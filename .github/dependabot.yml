@@ -4,6 +4,10 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly"
+    ignore:
+      # bootstrap-sass 3 JavaScript refuses to run with jQuery 4 or later.
+      - dependency-name: "jquery"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
