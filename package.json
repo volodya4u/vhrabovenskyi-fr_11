@@ -10,7 +10,7 @@
     "test": "karma start ./webpack/karma.conf.js --single-run"
   },
   "engines": {
-    "node": ">=22.15.0",
+    "node": ">=22.18.0",
     "npm": ">=10.0.0"
   },
   "browserslist": [
