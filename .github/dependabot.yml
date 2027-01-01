@@ -8,6 +8,9 @@ updates:
       # bootstrap-sass 3 JavaScript refuses to run with jQuery 4 or later.
       - dependency-name: "jquery"
         update-types: ["version-update:semver-major"]
+      # bootstrap-sass 3 uses colour functions that Sass 2 removed.
+      - dependency-name: "sass"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
