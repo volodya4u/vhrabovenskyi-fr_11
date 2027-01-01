@@ -56,7 +56,7 @@
     "sass": "1.109.0",
     "sass-loader": "17.2.0",
     "style-loader": "4.0.0",
-    "webpack": "5.113.0",
+    "webpack": "5.114.5",
     "webpack-cli": "8.0.0",
     "webpack-dev-server": "6.4.1",
     "webpack-merge": "6.0.1"
