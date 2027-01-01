@@ -2,7 +2,7 @@ FR_11 vhrabovenskyi test
 
 ## Prerequisites
 
-* Node 22.15 or newer
+* Node 22.18 or newer
 * npm 10 or newer
 
 Webpack and the rest of the build tools are installed locally with the project.
